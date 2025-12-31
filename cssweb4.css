@@ -1,0 +1,33 @@
+body {
+    font-family: Arial;
+    background: #f9e6ff;
+    line-height: 1.7;
+    padding: 20px;
+}
+
+h1 {
+    color: purple;
+    text-align: left;
+}
+
+.box {
+    background: white;
+    padding: 20px;
+    border: 1px solid #ccc;
+    width: 85%;
+    margin-bottom: 20px;
+}
+
+h2 {
+    color: #660066;
+}
+
+a {
+    text-decoration: none;
+    color: purple;
+    font-weight: bold;
+}
+
+a:hover {
+    text-decoration: underline;
+}
